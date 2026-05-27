@@ -2,7 +2,7 @@
 
 ## Slide 1 — Title
 
-### Umami — Food Delivery, Curated by Flavour Profile
+### The Pick — Food Delivery, Curated by Flavour Profile
 **A simplified ordering experience for time-pressed, cognitively overloaded users**
 
 ---
@@ -45,7 +45,7 @@
 
 ---
 
-## Slide 5 — The App Concept: Umami
+## Slide 5 — The App Concept: The Pick
 
 A food delivery platform that goes beyond standard restaurant browsing by curating dish recommendations based on each user's unique flavour profile.
 

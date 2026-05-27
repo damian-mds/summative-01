@@ -1,4 +1,4 @@
-<!-- Global Style Block — Umami "Calm Kitchen" Design System -->
+<!-- Global Style Block — The Pick "Calm Kitchen" Design System -->
 <style>
   :root {
     --bg: #1C1917;
@@ -365,7 +365,7 @@ layout: center
 class: 'text-center'
 ---
 
-# Umami
+# The Pick
 ## Food Delivery, Curated by Flavour Profile
 
 A food delivery platform that goes beyond restaurant browsing — it learns what you like and surfaces the best matching dishes, across every restaurant.
@@ -375,7 +375,7 @@ layout: center
 class: 'text-center'
 ---
 
-# Umami
+# The Pick
 ## Food Delivery, Curated by Flavour Profile
 
 <div class="tagline">
@@ -435,7 +435,7 @@ layout: two-cols
 ::left::
 
 ::
-- Umami learns **what you like** — not what restaurants you visit
+- The Pick learns **what you like** — not what restaurants you visit
 - 10-dimension flavour profile: spicy, sour, sweet, bitter, salty, umami, rich, smoky, tangy, earthy
 - Dishes ranked by **match score**, not popularity
 - One dish at a time — never overwhelming
@@ -817,7 +817,7 @@ class: 'text-center'
 
 <table class="comparison">
 <thead>
-<tr><th></th><th>Other Apps</th><th>Umami</th></tr>
+<tr><th></th><th>Other Apps</th><th>The Pick</th></tr>
 </thead>
 <tbody>
 <tr><td>Discovery</td><td>Restaurants</td><td><strong>Dishes</strong></td></tr>
@@ -835,7 +835,7 @@ layout: center
 class: 'text-center'
 ---
 
-# Umami
+# The Pick
 ## Food Delivery, Curated by Flavour Profile
 
 ---

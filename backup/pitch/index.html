@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pick — Pitch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="presentation" id="presentation">
+
+    <!-- Slide 1: Title -->
+    <section class="slide title-slide" data-slide="1">
+      <div class="slide-content vertical">
+        <div class="logo-mark">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="20" stroke="#7A9B8A" stroke-width="2" fill="none"/>
+            <path d="M18 30 C18 26, 21 22, 24 18 C27 22, 30 26, 30 30" stroke="#F3F7F4" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="24" cy="14" r="2.5" fill="#7A9B8A"/>
+          </svg>
+        </div>
+        <h1 class="title">The Pick</h1>
+        <p class="subtitle">Food Delivery, Curated by Flavour Profile</p>
+        <p class="tagline">Dish-first. Algorithm-first. Always free.</p>
+      </div>
+    </section>
+
+    <!-- Slide 2: The Problem -->
+    <section class="slide" data-slide="2">
+      <div class="chapter-label">Chapter 1</div>
+      <h2 class="section-title">The Problem</h2>
+      <div class="two-col">
+        <div class="col left">
+          <h3>Choice Overwhelm</h3>
+          <ul class="bullet-list">
+            <li>200+ dishes per restaurant</li>
+            <li>Swiping through walls of menus is exhausting</li>
+            <li>Decision fatigue kills conversion</li>
+          </ul>
+        </div>
+        <div class="col right">
+          <h3>Broken Discovery</h3>
+          <ul class="bullet-list">
+            <li>Restaurants are the unit, not dishes</li>
+            <li>Pick a restaurant, THEN scroll 50 items</li>
+            <li>No personalisation — popularity-based ranking</li>
+          </ul>
+        </div>
+      </div>
+      <div class="problem-quote">
+        "The problem isn't finding food. It's finding <em>your</em> food."
+      </div>
+    </section>
+
+    <!-- Slide 3: The Solution -->
+    <section class="slide" data-slide="3">
+      <div class="chapter-label">Chapter 2</div>
+      <h2 class="section-title">The Solution</h2>
+      <div class="two-col">
+        <div class="col left">
+          <h3>How It Works</h3>
+          <ol class="steps-list">
+            <li><span class="step-label">The Dish Game</span> — swipe dishes, profile builds itself</li>
+            <li><span class="step-label">One-Off Check</span> — dietary needs (optional — one tap to skip)</li>
+            <li><span class="step-label">Vibe Check</span> — what's your mood tonight?</li>
+            <li><span class="step-label">The Reveal</span> — one dish at a time, like a friend serving you</li>
+          </ol>
+        </div>
+        <div class="col right">
+          <h3>Design Principles</h3>
+          <ul class="bullet-list">
+            <li>One action per screen</li>
+            <li>No countdown timers. No urgency. No banners.</li>
+            <li><strong>"Pick something else"</strong> — always visible, always accessible</li>
+            <li>Designed explicitly for ADHD users</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: The Algorithm -->
+    <section class="slide" data-slide="4">
+      <div class="chapter-label">Chapter 3</div>
+      <h2 class="section-title">The Matching Algorithm</h2>
+      <div class="formula">
+        match_score = dish_bonus &times; 0.35<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ flavour_sim &times; 0.30<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ cuisine_pref &times; 0.15<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ frequency_pen &times; 0.15<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ context_boost &times; 0.05
+      </div>
+      <div class="algo-steps">
+        <div class="algo-step">
+          <span class="algo-num">1</span>
+          <span class="algo-text"><strong>Hard filters</strong> — dietary restrictions, allergies</span>
+        </div>
+        <div class="algo-step">
+          <span class="algo-num">2</span>
+          <span class="algo-text"><strong>Flavour match</strong> — cosine similarity</span>
+        </div>
+        <div class="algo-step">
+          <span class="algo-num">3</span>
+          <span class="algo-text"><strong>Context boost</strong> — time, mood, weather</span>
+        </div>
+        <div class="algo-step">
+          <span class="algo-num">4</span>
+          <span class="algo-text"><strong>Diversity penalty</strong> — gently downweight repeats</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5: Home Feed -->
+    <section class="slide" data-slide="5">
+      <div class="chapter-label">Chapter 4</div>
+      <h2 class="section-title">The Home Feed</h2>
+      <div class="feed-cards">
+        <div class="feed-card">
+          <span class="feed-icon">&#9679;</span>
+          <span class="feed-label">Greeting</span>
+          <span class="feed-desc">Time &amp; mood aware</span>
+        </div>
+        <div class="feed-card hero-card">
+          <span class="feed-icon">&#9733;</span>
+          <span class="feed-label">Your Pick</span>
+          <span class="feed-desc">One hero dish — "Order this" or "Show me more"</span>
+        </div>
+        <div class="feed-card">
+          <span class="feed-icon">&#8734;</span>
+          <span class="feed-label">Again &amp; Again</span>
+          <span class="feed-desc">Your 5 repeat favourites — one tap reorder</span>
+        </div>
+        <div class="feed-card">
+          <span class="feed-icon">&#9745;</span>
+          <span class="feed-label">Try Something New</span>
+          <span class="feed-desc">Gentle discovery — 3-4 dishes with reasons</span>
+        </div>
+      </div>
+      <p class="feed-note">Sections appear on scroll. Never all at once. Always calm.</p>
+    </section>
+
+    <!-- Slide 6: Design -->
+    <section class="slide" data-slide="6">
+      <div class="chapter-label">Chapter 5</div>
+      <h2 class="section-title">Design Language</h2>
+      <div class="palette-display">
+        <div class="swatch" style="background:#F3F7F4">
+          <span class="swatch-code">#F3F7F4</span>
+          <span class="swatch-label">Background</span>
+        </div>
+        <div class="swatch" style="background:#DCE8E1">
+          <span class="swatch-code">#DCE8E1</span>
+          <span class="swatch-label">Secondary</span>
+        </div>
+        <div class="swatch" style="background:#7A9B8A">
+          <span class="swatch-code">#7A9B8A</span>
+          <span class="swatch-label">Accent</span>
+        </div>
+        <div class="swatch" style="background:#37413C">
+          <span class="swatch-code">#37413C</span>
+          <span class="swatch-label">Dark</span>
+        </div>
+      </div>
+      <div class="design-principles">
+        <div class="design-item">
+          <span class="design-dot"></span>
+          <span>No pure white or pure black</span>
+        </div>
+        <div class="design-item">
+          <span class="design-dot"></span>
+          <span>Low saturation — nothing fights for attention</span>
+        </div>
+        <div class="design-item">
+          <span class="design-dot"></span>
+          <span>Warm undertones — feel like food, like home</span>
+        </div>
+        <div class="design-item">
+          <span class="design-dot"></span>
+          <span>WCAG AA for all text, 44x44pt touch targets</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7: Why Now -->
+    <section class="slide" data-slide="7">
+      <div class="chapter-label">Chapter 6</div>
+      <h2 class="section-title">Why Now</h2>
+      <table class="comparison-table">
+        <thead>
+          <tr><th></th><th>Other Apps</th><th>The Pick</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Discovery</td><td>Restaurants</td><td><strong>Dishes</strong></td></tr>
+          <tr><td>Ranking</td><td>Popularity</td><td><strong>Flavour match</strong></td></tr>
+          <tr><td>Personalisation</td><td>None</td><td><strong>10-dim profile</strong></td></tr>
+          <tr><td>Accessibility</td><td>Afterthought</td><td><strong>Foundation</strong></td></tr>
+          <tr><td>Privacy</td><td>Data collected</td><td><strong>On-device only</strong></td></tr>
+          <tr><td>Cost</td><td>Subscriptions</td><td><strong>Always free</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Slide 8: Close -->
+    <section class="slide close-slide" data-slide="8">
+      <div class="slide-content vertical">
+        <h1 class="title">The Pick</h1>
+        <p class="subtitle">Food Delivery, Curated by Flavour Profile</p>
+        <p class="tagline">Dish-first. Algorithm-first. Always free.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-controls">
+    <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous slide" tabindex="0">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 4L6 10L12 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="slide-dots" id="slideDots"></div>
+    <button class="nav-btn next-btn" id="nextBtn" aria-label="Next slide" tabindex="0">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M8 4L14 10L8 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

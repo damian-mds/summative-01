@@ -1,4 +1,4 @@
-# Umami — Food Delivery App, Curated by Flavour Profile
+# The Pick — Food Delivery App, Curated by Flavour Profile
 
 ## Concept
 A food delivery platform that goes beyond standard restaurant browsing by curating dish recommendations based on each user's unique flavour profile.
@@ -13,6 +13,8 @@ One of the five basic tastes (along with sweet, sour, salty, and bitter), referr
 "Umami" (うまみ / 美味み) literally translates from Japanese as **"pleasant taste" or "savoury taste"**.
 
 Conveys: savoury, depth, richness, flavour expertise.
+
+(The decided app name is The Pick)
 
 ### **The Pick**
 Evokes "chef's choice" or "house pick" — like a trusted restaurant host handing you a plate and saying "this one's for you."
@@ -62,7 +64,7 @@ Gen Z and Millennials — seeking a highly personalised, engaging, and shareable
   - Just hungry
 - Allows the first pick to be context-aware
 
-**5. The Reveal — First day of Umami**
+**5. The Reveal — First day of The Pick**
 - "Here's your first day. These feel like you."
 - One dish at a time, like a friend sliding plates across a table
 - "This one's spicy, but in a good way"
@@ -420,7 +422,7 @@ The app pays for itself through restaurant commissions — a small cut taken onl
 - **Always free to open, browse, or wander** — no account fee, no subscription friction, no "upgrade" prompts.
 - **No paywalls on features** — the flavour profile, "always keep" dishes, match scores, order history — all free.
 - **No "premium picks"** — there is no tier of dishes reserved for paying users. Every dish is available to everyone.
-- **The app's commission is invisible** — the user never sees a charge from Umami. They pay the restaurant's listed price and a clear delivery fee. The app's cut is absorbed silently.
+- **The app's commission is invisible** — the user never sees a charge from The Pick. They pay the restaurant's listed price and a clear delivery fee. The app's cut is absorbed silently.
 
 ### What This Means for Restaurants
 - **Commission only on successful orders** — no upfront costs, no subscription fees, no "pay to appear."
@@ -428,7 +430,7 @@ The app pays for itself through restaurant commissions — a small cut taken onl
 - **No "boosting" or "promoted" placements** — the feed looks identical whether a restaurant is a paying partner or not.
 
 ### What We Do NOT Do
-- **No subscription tiers for users** — "Umami Pro" does not exist.
+- **No subscription tiers for users** — "The Pick Pro" does not exist.
 - **No freemium model** — there is no "free" feature set designed to feel incomplete so you buy the rest.
 - **No ads** — never. No banners, no sponsored placements, no "this dish brought to you by."
 - **No dynamic commission** — rates are fixed per restaurant, never escalated by demand or order volume.
@@ -442,7 +444,7 @@ The app pays for itself through restaurant commissions — a small cut taken onl
 ## Notifications Strategy
 
 ### Guiding Philosophy
-Notifications are **messages about your order, not messages about using the app**. If you haven't opened Umami, nothing should push you to. Notifications exist to keep you informed during an active order — nothing more. After that, silence.
+Notifications are **messages about your order, not messages about using the app**. If you haven't opened The Pick, nothing should push you to. Notifications exist to keep you informed during an active order — nothing more. After that, silence.
 
 The guiding principle: a notification should feel like a text from a friend who is helping you, not a salesperson chasing commission. If in doubt, don't send it.
 
@@ -511,7 +513,7 @@ This message fires at most once per 30-day window. Never more.
 ## Discovery Preferences (User Autonomy Settings)
 
 ### Guiding Philosophy
-The app's default mode is **guided** — Umami picks for you. But if you want full control, it's available. Not pushed. Not highlighted. Just there, when you look for it.
+The app's default mode is **guided** — The Pick picks for you. But if you want full control, it's available. Not pushed. Not highlighted. Just there, when you look for it.
 
 Users can set their discovery style once during onboarding and change it anytime in settings. The setting is subtle, never nagging, never UI-consuming. The default is "guided" because that's why they downloaded the app — to stop making decisions from a wall of options.
 
